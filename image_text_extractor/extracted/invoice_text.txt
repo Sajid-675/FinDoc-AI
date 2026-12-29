@@ -1,0 +1,42 @@
+**xyz** Malda 732127 Malda 
+
+xyz Malda 732127 Malda 
+
+Invoice no.: 32873283232 Invoice date: 29/12/2026 Delivery/service date: 09/12/2026 Due date: 12/01/2027 VAT ID: DR12384398329 
+
+# **Invoice** 
+
+|**Item**|**Quantity**|**Price**|**Tax**|**Total**|
+|---|---|---|---|---|
+|1<br>Sajid Ikbal|1 pc|INR 200.00|18%|INR 200.00|
+|||Total (Net):||INR 200.00|
+|||Tax 18%:||INR 36.00|
+|||Total (Gross):||INR 236.00|
+|||**Amount due:**||**INR 236.00**|
+
+
+
+### **Recipient** 
+
+E-Address: ikbalsajid40268@gmail.com 
+
+## **Place of delivery/service** 
+
+Address: 
+
+## **Notes and remarks** 
+
+Payment reference: 28728673298732 
+
+Please transfer the invoice amount of 236.00 INR by the due date 12/01/2027. 
+
+**Payment details** Bank: canara Account holder: jeet Account number: 123298983298912 BIC: bic 
+
+VAT ID: DR982198329832 
+
+Tax ID: 32673232 E-Address: ikbalsajid40268@gmail.com 
+
+**Address** xyz Malda 732127 Malda 
+
+1 / 1 
+
