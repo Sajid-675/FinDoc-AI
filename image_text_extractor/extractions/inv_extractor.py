@@ -1,5 +1,5 @@
-from text_pdf_extract import extract_text_from_invoice
-from image_pdf_extractor import extract_text_using_ocr
+from .text_pdf_extract import extract_text_from_invoice
+from .image_pdf_extractor import extract_text_using_ocr
 
 def extract_invoice_text(invoice):
 
