@@ -178,7 +178,7 @@ Some fields still require improvement, particularly vendor/recipient identificat
 - [x] Local LLM integration
 - [x] Structured invoice extraction
 - [ ] Improve extraction accuracy
-- [ ] Support scanned invoices through OCR
+- [x] Support scanned invoices through OCR
 
 ### Phase 2 – Data Validation
 
