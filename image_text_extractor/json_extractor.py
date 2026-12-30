@@ -12,9 +12,10 @@ MODEL = "qwen3:8b"
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
 
-INPUT_DIR = Path("image_text_extractor/extracted_md")
+BASE_DIR = Path(__file__).parent
 
-OUTPUT_DIR = Path("image_text_extractor/extracted_json")
+INPUT_DIR = BASE_DIR / "extracted_md"
+OUTPUT_DIR = BASE_DIR / "extracted_json"
 
 
 # ==========================================
