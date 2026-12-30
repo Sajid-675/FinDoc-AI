@@ -1,4 +1,4 @@
-from extractions.text_pdf_extract import extract_text_from_invoice
+from extractions.inv_extractor import extract_invoice_text
 from pathlib import Path    
 
 folder = Path("image_text_extractor/data/invoices")
@@ -9,7 +9,7 @@ pdf_files = list(folder.glob("*.pdf"))
 output_folder.mkdir(parents=True, exist_ok=True)
 for pdf in pdf_files:
 
-    md=extract_text_from_invoice(pdf)
+    md=extract_invoice_text(pdf)
 
     with open(output_folder / f"{pdf.stem}.md", "w", encoding="utf-8") as file:
         file.write(md)
