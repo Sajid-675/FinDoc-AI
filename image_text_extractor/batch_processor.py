@@ -1,8 +1,10 @@
 from extractions.inv_extractor import extract_invoice_text
 from pathlib import Path    
 
-folder = Path("image_text_extractor/data/invoices")
-output_folder = Path("image_text_extractor/extracted_md")
+BASE_DIR = Path(__file__).parent
+
+folder = BASE_DIR / "data" / "invoices"
+output_folder = BASE_DIR / "extracted_md"
 
 pdf_files = list(folder.glob("*.pdf"))
 
